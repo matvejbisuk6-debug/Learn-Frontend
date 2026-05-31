@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+    <head>
+	<meta charset="utf-8">
+	<title>Главная страница</title>
+	</head>
+	<body>
+	<!-- Задача 1 Базовая форма обратной связи -->
+	<form action="https://your-site.com" method="post">
+	<legend>Напишите нам</legend>
+	<fieldset>
+	<input type="text" placeholder="Введите имя" name="User_name" id="user_name">
+	</fieldset>
+	<fieldset>
+	<input type="email" placeholder="Введите email">
+	</fieldset>
+	<fieldset>
+	<textarea type="text" placeholder="Введите сообщение">
+	</textarea>
+	</fieldset>
+	<input type="button" value="Отправить">
+	</form>
+	
+	<hr> 
+	<!-- Задача 2 Опросник с выбором вариантов -->
+	<legend>Опрос о предпочтениях  в кино</legend>
+	<fieldset>
+	<p>Ваш любимый жанр</p>
+	<label>Комедия</label>
+	<input type="radio" name="film">
+	<label>Драма</label>
+	<input type="radio" name="film"><br><br>
+	<label>Фантастика</label>
+	<input type="radio" name="film"><br><br>
+	
+	<p>Какие устройства вы используете для просмотра?</p>
+	<label>Телефон</label>
+	<input type="checkbox">
+	<label>Планшет</label>
+	<input type="checkbox">
+	<label>Ноутбук/ПК</label>
+	<input type="checkbox">
+	<label>Телевизор</label>
+	<input type="checkbox">
+	
+	<select>
+	<label>Как часто вы смотрите фильмы:</label>
+	<option>Каждый день</option>
+	<option>Раз в неделю</option>
+	<option>Раз в месяц</option>	
+	</select>
+	</fieldset>
+	
+	<hr>
+	<!-- Задача 3 Форма регистрации с валидацией -->
+	<p>Создание аккаунта</p>
+	<input type="text" minlength="4" maxlength="12" placeholder="Введите логин">
+	<input type="password" placeholder="Введите пароль">
+	<input type="tel" placeholder="Введите телефон" pattern="^\+7\s?\(?\d{3}\)?\s?\d{3}-?\d{2}-?\d{2}$" name="phone">
+	<input type="number" name="age" min="1950" max="2018" placeholder="Введите год рождения">
+	
+	<hr>
+	<!-- Задача 4 Профессиональная анкета со скрытыми подсказками -->
+	<label for="city">Ваш город:</label>
+	<input id="city" type="text" list="cities">
+	<datalist id="cities">
+	<option>Санкт-Петербург</option>
+	<option>Москва</option>
+	<option>Екатеринбург</option>
+	<option>Екатеринодар(Краснодар)</option>
+	<option>Владивосток</option>
+	<option>Самара</option>
+	<option>Вятка(Киров)</option>
+	<option>Симбирск(Ульяновск)</option>
+	</datalist>
+	
+	<hr>
+	<!-- Задача 5 Настройка личного кабинета(слайдеры и цвет) -->
+	<form>
+	<label for="volume">Громкость</label>
+	<input id="volume" type="range" min="0" max="100" value="50">
+	<button type="reset">Сбросить</button>
+	
+	<input type="color">
+	</form>
+	</body>
+</html>
